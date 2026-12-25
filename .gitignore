@@ -13,3 +13,6 @@ node_modules/
 
 # build
 dist/
+
+# reel renders
+reel/out/
